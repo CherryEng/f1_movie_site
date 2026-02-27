@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>映画「F1&reg;/エフワン」オフィシャルサイト</title>
+	<!-- 下記：favicon（ファビコン）今後授業で実装の紹介をします -->
+	<link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+	<!-- 初期化CSS -->
+	<link rel="stylesheet" href="css/destyle.css">
+	<!-- googlefonts -->
+	<link
+		href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Teko:wght@300..700&display=swap"
+		rel="stylesheet">
+	<!-- 独自CSS -->
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+	<div id="loading-screen">
+		<img src="images/logo.svg" alt="ロゴ" class="logo">
+	</div>
+	<header>
+		<nav class="gnav">
+			<dl>
+				<dt>Official SNS</dt>
+				<dd><a href="https://x.com/F1Movie_jp" target="_blank"><img src="images/icon_x_wht.png" alt="公式Xアカウントリンク"></a>
+				</dd>
+			</dl>
+			<ul>
+				<li><a href="index.html">TOP</a></li>
+				<li><a href="index.html#introduction">INTRODUCTION</a></li>
+				<li><a href="index.html#story">STORY</a></li>
+				<li class="red"><a href="page1.html">CHARACTER</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main id="chara_main">
+		<div id="close">
+			<p><img src="images/modal_images/btn_close.svg" alt=""></p>
+		</div>
+		<div class="hidden modal" id="modal">
+			<div id="modal_inner">
+				<p><img id="modal_image" src="images/modal_images/main_sonny.jpg" alt=""></p>
+			</div>
+		</div>
+		</div>
+		<h2 class="ttl_chara"><img src="images/ttl_chara.svg" alt=""></h2>
+		<ul class="characters">
+			<li class="chara" data-img="images/modal_images/main_sonny.jpg">
+				<img src="images/sonny.jpg" alt="">
+				<div class="name">
+					<p class="en_name">Sonny</p>
+					<p class="jp_name">ソニー</p>
+					<p class="actor">ブラッド・ピット</p>
+					<p class="voice_actor">堀内 賢雄</p>
+				</div>
+			</li>
+			<li class="chara" data-img="images/modal_images/main_joshua.jpg">
+				<img src="images/joshua.jpg" alt="">
+				<div class="name">
+					<p class="en_name">Joshua</p>
+					<p class="jp_name">ジョシュア</p>
+					<p class="actor">ダムソン・イドリス</p>
+					<p class="voice_actor">森本 慎太郎(SixTones)</p>
+				</div>
+			</li>
+			<li class="chara" data-img="images/modal_images/main_kate.jpg">
+				<img src="images/kate.jpg" alt="">
+				<div class="name">
+					<p class="en_name">Kate</p>
+					<p class="jp_name">ケイト</p>
+					<p class="actor">ケリー・コンドン</p>
+					<p class="voice_actor">佐古 真弓</p>
+				</div>
+			</li>
+			<li class="chara" data-img="images/modal_images/main_ruben.jpg">
+				<img src="images/ruben.jpg" alt="">
+				<div class="name">
+					<p class="en_name">Ruben</p>
+					<p class="jp_name">ルーベン</p>
+					<p class="actor">ハビエル・バルデム</p>
+					<p class="voice_actor">大塚 明夫</p>
+				</div>
+			</li>
+		</ul>
+		<button class="btn"><a href="index.html">BACK TO TOP PAGE</a></button>
+		<div class="bg">
+			<button class="top_btn"><a href="#chara_main">&uparrow;</a></button>
+		</div>
+	</main>
+	<footer>
+		<p class="wb"><a href="https://www.warnerbros.co.jp/?_ga=2.162032191.2044818687.1751870972-56287285.1751870972"
+				target="_blank"><img src="images/icon_wb_wht.png" alt="ワーナーブラザーズ公式サイトへのリンク"></a></p>
+		<ul class="policy">
+			<li><a href="https://www.wbdprivacy.com/policycenter/b2c/" target="_blank">プライバシー方針</a></li>
+			<li><a href="https://www.warnerbros.co.jp/terms/?_ga=2.100164125.2044818687.1751870972-56287285.1751870972"
+					target="_blank">利用規約</a></li>
+		</ul>
+		<ul class="sns_link">
+			<li><a href="https://x.com/warnerjp" target="_blank"><img src="images/icon_x_wht.png" alt=""></a></li>
+			<li><a href="https://www.facebook.com/warnerbrosjpn/" target="_blank"><img src="images/icon_fb_wht.png"
+						alt=""></a>
+			</li>
+			<li><a href="https://www.instagram.com/warnerjp_official/" target="_blank"><img src="images/icon_insta_wht.png"
+						alt=""></a></li>
+			<li><a href="https://www.youtube.com/user/WBondemand" target="_blank"><img src="images/icon_yt_wht.png"
+						alt=""></a>
+			</li>
+			<li><a href="https://page.line.me/warnerbros.jp?openQrModal=true" target="_blank"><img
+						src="images/icon_line_wht.png" alt=""></a></li>
+			<li><a href="https://www.tiktok.com/@warnerjp" target="_blank"><img src="images/icon_tt_wht.png" alt=""></a></li>
+		</ul>
+		<small>&copy;2025 Warner Bros.Ent.All Rights Reserved</small>
+	</footer>
+	<script src="js/main.js"></script>
+</body>
+
+</html>
